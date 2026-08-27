@@ -1,0 +1,1 @@
+se(Ultra("SensorUltraT") > 7 ou Ultra("SensorUltraT") !=0-1) entao {Escrever("ACHEI A VERM")Parar()}
